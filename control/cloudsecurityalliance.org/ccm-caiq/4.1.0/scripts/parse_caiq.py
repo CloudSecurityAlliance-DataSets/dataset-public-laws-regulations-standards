@@ -14,7 +14,7 @@ The script refuses a workbook whose cell A1 does not stamp caiq_version 4.1.0
 and the CCM version given by --expect-ccm-version (default 4.1.1).
 
 Source spreadsheets are gitignored. Pull from
-s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm-caiq/4.1.0/
+s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm-caiq/4.1.0/
 
 Usage:
     ./parse_caiq.py --input ../CAIQv4.1.0-star_security_questionnaire-generated_at_2026_10_02.xlsx

@@ -127,7 +127,7 @@ committed extraction, and each "Punctuation/spacing/case only" flag correct.
 ## Rebuilding
 
 Pull the workbook from
-`s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm-caiq/4.1.0/`,
+`s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm-caiq/4.1.0/`,
 then:
 
 ```bash

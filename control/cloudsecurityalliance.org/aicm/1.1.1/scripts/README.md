@@ -47,7 +47,7 @@ question is open — see the note in
 ## Rebuilding the AICM extraction
 
 Source spreadsheets are gitignored. Pull from
-`s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.1/`.
+`s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.1/`.
 
 ```bash
 ./parse_aicm.py --input ../AICMv1.1.1-generated_at_2026_07_22.xlsx

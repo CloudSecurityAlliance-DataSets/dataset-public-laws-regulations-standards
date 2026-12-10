@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Mirror binary originals (PDF / XLSX / DOCX / ZIP) at SecID-canonical paths
-# into s3://dataset-public-laws-regulations-standards/<relative-path>.
+# into s3://cino-prod-dataset-public-laws-regulations-standards/<relative-path>.
 #
 # Idempotent: aws s3 sync only uploads files that don't already exist (or have
 # different size/etag). Safe to re-run after new docs land.
@@ -21,8 +21,8 @@
 # - Profile: csa (assumes ~/.aws/config has the csa profile).
 set -euo pipefail
 
-BUCKET="s3://dataset-public-laws-regulations-standards"
-PROFILE="csa"
+BUCKET="s3://cino-prod-dataset-public-laws-regulations-standards"
+PROFILE="cino-prod"
 TYPE_ROOTS=(control regulation reference methodology weakness ttp capability advisory disclosure entity)
 
 DRY_RUN=""

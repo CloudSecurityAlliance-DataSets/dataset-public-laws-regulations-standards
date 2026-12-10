@@ -66,7 +66,7 @@ The AICM v1.1 bundle also ships three PDFs, extracted to markdown under
 | STAR for AI Level 1 Submission Guide | [`reference/cloudsecurityalliance.org/star-for-ai-level-1-submission-guide/v1.1/`](../../../../reference/cloudsecurityalliance.org/star-for-ai-level-1-submission-guide/v1.1/) |
 
 Source spreadsheets are gitignored. Pull from
-`s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.0/`.
+`s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.0/`.
 
 ```bash
 cd scripts

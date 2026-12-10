@@ -13,12 +13,12 @@ This repo is the **bulk-processed layer** of a three-tier data architecture:
 3. **Per-item SecID-{type} repos** (future, e.g. `SecID-control`, `SecID-weakness`) — per-control / per-weakness / per-article splits with provenance envelopes.
 
 Originals (PDFs, XLSX, etc.) and full extraction history live in S3:
-- `s3://dataset-public-laws-regulations-standards/` — public-license content
-- `s3://dataset-private-laws-regulations-standards/` — restricted/licensed content
+- `s3://cino-prod-dataset-public-laws-regulations-standards/` — public-license content
+- `s3://cino-prod-dataset-private-laws-regulations-standards/` — restricted/licensed content
 
 This git repo holds only the **current extraction** of each document; S3 has all extractions ever produced.
 
-S3 layout mirrors the repo's SecID structure exactly: an original PDF at `control/nist.gov/800-53/r5/800-53-r5.pdf` in git lands at `s3://dataset-public-laws-regulations-standards/control/nist.gov/800-53/r5/800-53-r5.pdf` in S3. To populate or refresh the public bucket from local originals (idempotent — only uploads new/changed files):
+S3 layout mirrors the repo's SecID structure exactly: an original PDF at `control/nist.gov/800-53/r5/800-53-r5.pdf` in git lands at `s3://cino-prod-dataset-public-laws-regulations-standards/control/nist.gov/800-53/r5/800-53-r5.pdf` in S3. To populate or refresh the public bucket from local originals (idempotent — only uploads new/changed files):
 
 ```bash
 tools-resources/utils/sync_originals_to_s3.sh             # do it

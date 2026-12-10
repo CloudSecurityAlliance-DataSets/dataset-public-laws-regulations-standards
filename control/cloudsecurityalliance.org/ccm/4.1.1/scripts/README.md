@@ -8,7 +8,7 @@
 ## Rebuilding
 
 Source spreadsheets are gitignored. Pull the workbook from
-`s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm/4.1.1/`
+`s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm/4.1.1/`
 into the parent directory, then:
 
 ```bash

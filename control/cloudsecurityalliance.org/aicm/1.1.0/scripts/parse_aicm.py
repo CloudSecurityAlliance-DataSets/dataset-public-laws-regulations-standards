@@ -20,7 +20,7 @@ Updated from the v1.0.3 parser (../../1.0.3/scripts/parse_aicm.py). Changes:
   * Paths come from the command line instead of a hardcoded bundle directory.
 
 Source spreadsheets are gitignored. Pull from
-s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.0/
+s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.0/
 
 Usage:
     ./parse_aicm.py --input AICMv1.1.0-generated_at_2026_06_18.xlsx
