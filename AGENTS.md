@@ -25,7 +25,7 @@ tools-resources/utils/sync_originals_to_s3.sh             # do it
 tools-resources/utils/sync_originals_to_s3.sh --dry-run   # preview first
 ```
 
-The script uses the `csa` AWS profile and only touches binary originals (`*.pdf`, `*.xlsx`, `*.docx`, `*.zip`, `*.tar.gz`) under SecID type roots. It does NOT upload markdown extractions or derived CSV/JSON — those live in git. It also skips `tools-resources/PROCESSED-US/` (working-copy DOCX files not at SecID-canonical paths; map and move those by hand when needed).
+The script uses the `cino-prod` AWS profile and only touches binary originals (`*.pdf`, `*.xlsx`, `*.docx`, `*.zip`, `*.tar.gz`) under SecID type roots. It does NOT upload markdown extractions or derived CSV/JSON — those live in git. It also skips `tools-resources/PROCESSED-US/` (working-copy DOCX files not at SecID-canonical paths; map and move those by hand when needed).
 
 Companion private repo: [`dataset-private-laws-regulations-standards`](https://github.com/CloudSecurityAlliance-DataSets/dataset-private-laws-regulations-standards) mirrors this same SecID layout for licensed/restricted sources (ISO, IEEE, members-only frameworks). Access is gated; content from those sources must not appear here.
 
