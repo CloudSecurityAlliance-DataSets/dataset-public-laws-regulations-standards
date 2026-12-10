@@ -32,7 +32,7 @@ Usage:
 
 --old and --new each accept either an extracted AICM JSON (as committed in this
 repo) or a publisher AICM .xlsx. Source spreadsheets are gitignored here; pull
-them from s3://cino-prod-dataset-public-laws-regulations-standards/control/
+them from s3://dataset-public-laws-regulations-standards/control/
 cloudsecurityalliance.org/aicm/<version>/.
 """
 
