@@ -732,10 +732,10 @@ copyright notice and `caiq_version` stamp all still say 1.1.0. See
 Both workbooks are gitignored. Pull from S3:
 
 ```bash
-aws --profile csa s3 cp \
-  s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.0/AICMv1.1.0-generated_at_2026_06_18.xlsx .
-aws --profile csa s3 cp \
-  s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.1/AICMv1.1.1-generated_at_2026_07_22.xlsx .
+aws --profile cino-prod s3 cp \
+  s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.0/AICMv1.1.0-generated_at_2026_06_18.xlsx .
+aws --profile cino-prod s3 cp \
+  s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.1/AICMv1.1.1-generated_at_2026_07_22.xlsx .
 ```
 
 The extraction-level diff needs no source workbook — both JSON files are

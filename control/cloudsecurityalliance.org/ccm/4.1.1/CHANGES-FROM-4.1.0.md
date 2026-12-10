@@ -347,7 +347,7 @@ python3 check_figures.py
 ```
 
 Both workbooks are in
-`s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm/<version>/`.
+`s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm/<version>/`.
 `parse_ccm.py` needs pandas and openpyxl; for example,
 `uv run --no-project --with pandas --with openpyxl python parse_ccm.py …`.
 

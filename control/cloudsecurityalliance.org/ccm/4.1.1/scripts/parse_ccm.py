@@ -20,7 +20,7 @@ kept verbatim, not folded into null, and tallied in
 source_data_notes.sentinel_values.
 
 Source spreadsheets are gitignored. Pull from
-s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm/4.1.1/
+s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/ccm/4.1.1/
 
 Usage:
     ./parse_ccm.py --input ../CCMv4.1.1-generated_at_2026_10_02.xlsx

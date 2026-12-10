@@ -206,7 +206,7 @@ under [`../../aicm-caiq/`](../../aicm-caiq/).
 ## Reproducing
 
 Source spreadsheets are gitignored. Pull from
-`s3://dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.1/`.
+`s3://cino-prod-dataset-public-laws-regulations-standards/control/cloudsecurityalliance.org/aicm/1.1.1/`.
 
 ```bash
 cd scripts
